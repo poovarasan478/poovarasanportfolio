@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio of Poovarasan G.</title>
+</head>
+<body>
+    <header>
+        <h1 style="text-align:center;">Poovarasan G.</h1>
+        <p style="text-align:center;">Home | Projects | About | Contact</p>
+    </header>
+    <h2 style="text-align:center;">Student, Computer Science</h2>
+    <table border="1" width="100%">
+        <tr>
+            <td>
+                <h3>About Me</h3>
+                <p>Computer science student passionate about programming, innovation, and technology.</p>
+            </td>
+            <td>
+                <h3>Skills</h3>
+                <ul>
+                    <li>Java Programming</li>
+                    <li>Data Structures</li>
+                    <li>Algorithm Analysis</li>
+                    <li>Web Development</li>
+                </ul>
+            </td>
+            <td>
+                <h3>Projects</h3>
+                <ul>
+                    <li>Postfix Calculator in Java</li>
+                    <li>Student Startup Portal</li>
+                    <li>Academic Poster Presentations</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    <footer style="text-align:center;">
+        © 2025 All rights reserved by Poovarasan G.
+    </footer>
+</body>
+</html>
