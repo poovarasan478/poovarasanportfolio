@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poovarasan G - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      border-bottom: 2px solid #333;
+      padding-bottom: 5px;
+    }
+
+    .project {
+      margin-bottom: 20px;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Poovarasan G</h1>
+    <p>Web Developer | Programmer | Tech Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Poovarasan G, a passionate web developer with experience in building simple and functional websites. I love learning ne
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>1. Personal Portfolio Website</h3>
+    <p>A responsive website built with HTML, CSS, and JavaScript to showcase my skills and projects. Includes smooth scrolling and a contact form.</p>
+    <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+    <p><a href="https://github.com/poovarasan/portfolio" target="_blank">View on GitHub</a></p>
+  </div>
+
+  <div class="project">
+    <h3>2. Todo List App</h3>
+    <p>A simple yet powerful todo list app that allows users to add, edit, and delete tasks. It uses local storage to save tasks between sessions.</p>
+    <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+    <p><a href="https://github.com/poovarasan/todo-app" target="_blank">View on GitHub</a></p>
+  </div>
+
+  <div class="project">
+    <h3>3. Weather App</h3>
+    <p>This web application fetches real-time weather data based on user location using OpenWeatherMap API. Displays temperature, humidity, and condition.</p>
+    <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, API</p>
+    <p><a href="https://github.com/poovarasan/weather-app" target="_blank">View on GitHub</a></p>
+  </div>
+
+  <div class="project">
+    <h3>4. Student Management System</h3>
+    <p>A backend project that manages student records with options to add, update, delete, and search data. Uses file handling and basic database logic.</p>
+    <p><strong>Tech Stack:</strong> Python</p>
+    <p><a href="https://github.com/poovarasan/student-management" target="_blank">View on GitHub</a></p>
+  </div>
+
+</section>
